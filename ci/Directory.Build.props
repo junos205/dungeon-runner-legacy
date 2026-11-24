@@ -1,0 +1,9 @@
+<Project>
+  <!-- 두 csproj(Game.Core, Game.Core.Tests)가 같은 폴더에 있어 obj/bin을 공유하면
+       복원 산출물(project.assets.json)이 서로 덮어써 빌드가 깨진다.
+       프로젝트 이름별로 중간 산출물 경로를 분리한다. -->
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>obj/$(MSBuildProjectName)/</BaseIntermediateOutputPath>
+    <BaseOutputPath>bin/$(MSBuildProjectName)/</BaseOutputPath>
+  </PropertyGroup>
+</Project>
