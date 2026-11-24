@@ -12,7 +12,7 @@ namespace Game.Core
         public int Proc(int t, int c, int b, bool isEvent, int diff)
         {
             // --- 보상 계산 ---
-            int r = c * 10 + b * 50;
+            int r = c * 20 + b * 50;
             if (diff == 2) r = (int)(r * 1.2f);
             if (diff == 3) r = (int)(r * 1.5f);
             if (isEvent) r = (int)(r * 1.5f);
