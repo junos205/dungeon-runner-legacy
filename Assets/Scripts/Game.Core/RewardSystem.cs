@@ -8,7 +8,7 @@ namespace Game.Core
         public string grade;   // 최근 판정 등급 ("S"/"A"/"B"/"C")
         public int lastR;      // 최근 보상액
 
-        // t: 클리어 시간(초), c: 코인 수, b: 보스 처치 수, diff: 난이도(1~3)
+        // t: 클리어 시간(초), c: 코인 수, b: 보스 처치 수, diff: 난이도(1~3), isEvent: 이벤트 기간 여부
         public int Proc(int t, int c, int b, bool isEvent, int diff)
         {
             // --- 보상 계산 ---
